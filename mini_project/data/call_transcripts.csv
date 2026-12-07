@@ -1,0 +1,999 @@
+call_id,agent_id,call_date,duration_sec,transcript,resolved
+CALL001,AG001,2026-01-04,177,"Agent: Good afternoon, you are speaking with Avery at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Sofia. I noticed two identical charges on my monthly statement from Tuesday and I need one reversed.
+Customer: My reference number is REF-5001 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5001.
+Agent: Thank you, the security verification check is complete.
+Agent: I reviewed your billing ledger, confirmed the duplicate authorization, and processed a full reversal for the extra charge.
+Agent: The refund confirmation has been emailed to your registered address and will settle within 3 to 5 business days.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL002,AG002,2026-01-06,329,"Agent: Hi there, Jordan here from Northstar Support. How can I help?
+Customer: Hi, my name is Liam. My home fiber connection keeps dropping every twenty minutes since yesterday evening.
+Customer: My reference number is REF-5002 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I ran remote diagnostics on your router line, detected signal packet loss, and pushed a firmware reset plus booked a line technician.
+Agent: Your technician visit is confirmed for tomorrow morning under reference NS-1002.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL003,AG003,2026-01-08,677,"Agent: Thank you for calling Northstar Customer Support. My name is Morgan. How may I assist you today?
+Customer: Hi, my name is Chloe. My order shows delivered on the portal, but nothing arrived at my doorstep.
+Customer: My reference number is REF-5003 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5003.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I checked the courier scan GPS log, saw it was dropped at the wrong building, and dispatched a priority replacement shipment.
+Agent: Your replacement order is booked with express delivery under tracking reference NS-1003.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL004,AG004,2026-01-10,256,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Alex. I am locked out of my online portal after resetting my password twice.
+Customer: My reference number is REF-5004 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5004.
+Agent: Thank you, the security verification check is complete.
+Agent: Your account lock was triggered by a multi-factor token sync error that requires identity desk approval.
+Agent: I escalated your unlock request to our security operations team under ticket NS-1004 for review within 4 hours.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL005,AG005,2026-01-12,156,"Agent: Thank you for calling Northstar Customer Support. My name is Riley. How may I assist you today?
+Customer: Hi, my name is Sofia. My annual plan auto-renewed this morning even though I meant to switch to monthly billing.
+Customer: My reference number is REF-5005 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5005.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I cancelled the annual renewal cycle, switched your plan to monthly billing, and issued a prorated credit.
+Agent: Your updated monthly schedule and credit receipt are recorded under NS-1005.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL006,AG006,2026-01-14,545,"Agent: Good afternoon, you are speaking with Taylor at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Liam. The smart thermostat I ordered arrived with a cracked display screen.
+Customer: My reference number is REF-5006 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5006.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I approved an instant warranty swap, emailed a prepaid return label, and queued a brand-new unit for dispatch.
+Agent: Your replacement shipment and return label details are saved under NS-1006.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL007,AG007,2026-01-16,32,"Agent: Good afternoon, Casey speaking.
+Customer: Oh sorry, I dialed the wrong extension—I needed hardware sales.
+Agent: No problem at all. I can transfer you over or you can call our sales desk directly.
+Customer: I will redial sales, thanks.",No
+CALL008,AG008,2026-01-18,328,"Agent: Thank you for calling Northstar Customer Support. My name is Quinn. How may I assist you today?
+Hi, my name is Alex. I want to upgrade my data tier before traveling next week without losing my current discount.
+Customer: My reference number is REF-5008 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5008.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: The legacy promotional code on your account is incompatible with the new Plus tier under current rules.
+Agent: I saved a comparison quote under NS-1008 and escalated an exception request to the retention desk.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL009,AG009,2026-01-20,702,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Sofia. I returned my router two weeks ago and still have not seen the deposit refund.
+Customer: My reference number is REF-5009 if that helps.
+[Crosstalk] Customer: Sorry, go ahead—I didn't mean to talk over you. Agent: No worries at all, please continue.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5009.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I matched the warehouse scan receipt to your account and released the held deposit refund manually.
+Agent: The deposit refund is processed under NS-1009 and will appear within 3 working days.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL010,AG010,2026-01-22,180,"Agent: Thank you for calling Northstar Customer Support. My name is Devon. How may I assist you today?
+Customer: Hi, my name is Liam. I signed up using a referral code last month, but the welcome credit never appeared on my bill.
+Customer: My reference number is REF-5010 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5010.
+Agent: Thank you, the security verification check is complete.
+Agent: I verified the referral eligibility on your signup date and applied the promotional credit directly to your next invoice.
+Agent: Your adjusted invoice balance is confirmed under reference NS-1010.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL011,AG011,2026-01-24,337,"Agent: Good afternoon, you are speaking with Rowan at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Chloe. I noticed two identical charges on my monthly statement from Tuesday and I need one reversed.
+Customer: My reference number is REF-5011 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5011.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I located the pending duplicate entry, which is still awaiting settlement from the payment processor before we can reverse it.
+Agent: I have flagged the transaction under case NS-1011 and scheduled a billing callback once settlement clears tomorrow.
+Customer: Okay, I understand the next step. Please keep me updated.",No
+CALL012,AG012,2026-01-26,623,"Agent: Hi there, Parker here from Northstar Support. How can I help?
+Customer: Hi, my name is Alex. My home fiber connection keeps dropping every twenty minutes since yesterday evening.
+Customer: My reference number is REF-5012 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I ran remote line diagnostics and found an active neighborhood node outage affecting your area.
+Agent: Network engineering is working on the node repair under NS-1012, and an SMS outage alert has been enabled for your account.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL013,AG001,2026-01-28,255,"Agent: Thank you for calling Northstar Customer Support. My name is Avery. How may I assist you today?
+Customer: Hi, my name is Sofia. My order shows delivered on the portal, but nothing arrived at my doorstep.
+Customer: My reference number is REF-5013 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5013.
+Agent: Thank you, the security verification check is complete.
+Agent: I checked the courier scan GPS log, saw it was dropped at the wrong building, and dispatched a priority replacement shipment.
+Agent: Your replacement order is booked with express delivery under tracking reference NS-1013.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL014,AG002,2026-01-30,47,"Agent: Welcome to Northstar Support, my name is Jordan.
+Hello? Can you hear me? My signal is breaking up.
+[Crosstalk] Agent: I can barely hear you—could you repeat your reference number?
+Customer: It is REF— [audio disconnected]",No
+CALL015,AG003,2026-02-01,794,"Agent: Thank you for calling Northstar Customer Support. My name is Morgan. How may I assist you today?
+Customer: Hi, my name is Chloe. My annual plan auto-renewed this morning even though I meant to switch to monthly billing.
+Customer: My reference number is REF-5015 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5015.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I cancelled the annual renewal cycle, switched your plan to monthly billing, and issued a prorated credit.
+Agent: Your updated monthly schedule and credit receipt are recorded under NS-1015.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL016,AG004,2026-02-03,293,"Agent: Good afternoon, you are speaking with Cameron at Northstar Care. What can I help you sort out today?
+Hi, my name is Alex. The smart thermostat I ordered arrived with a cracked display screen.
+Customer: My reference number is REF-5016 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5016.
+Agent: Thank you, the security verification check is complete.
+Agent: Our warehouse team needs photos of the outer shipping box before releasing a damage replacement.
+Agent: I sent an upload link tied to NS-1016 so we can ship your replacement as soon as the photos arrive.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL017,AG005,2026-02-05,255,"Agent: Hi there, Riley here from Northstar Support. How can I help?
+Customer: Hi, my name is Sofia. I need to move my Friday installation window because I have a conflict at work.
+Customer: My reference number is REF-5017 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I checked the regional dispatch calendar and moved your installation to Monday afternoon between 1 PM and 3 PM.
+Agent: Your updated appointment slot is locked in under booking reference NS-1017.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL018,AG006,2026-02-07,688,"Agent: Thank you for calling Northstar Customer Support. My name is Taylor. How may I assist you today?
+Customer: Hi, my name is Liam. I want to upgrade my data tier before traveling next week without losing my current discount.
+Customer: My reference number is REF-5018 if that helps.
+[Crosstalk] Customer: Sorry, go ahead—I didn't mean to talk over you. Agent: No worries at all, please continue.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5018.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I applied the upgrade to the Plus tier while preserving your loyalty discount on the account.
+Agent: The new data allowance is active immediately under order NS-1018.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL019,AG007,2026-02-09,276,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Chloe. I returned my router two weeks ago and still have not seen the deposit refund.
+Customer: My reference number is REF-5019 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5019.
+Agent: Thank you, the security verification check is complete.
+Agent: I matched the warehouse scan receipt to your account and released the held deposit refund manually.
+Agent: The deposit refund is processed under NS-1019 and will appear within 3 working days.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL020,AG008,2026-02-11,202,"Agent: Thank you for calling Northstar Customer Support. My name is Quinn. How may I assist you today?
+Customer: Hi, my name is Alex. I signed up using a referral code last month, but the welcome credit never appeared on my bill.
+Customer: My reference number is REF-5020 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5020.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: The referral link was entered after checkout, which requires manual marketing team validation.
+Agent: I submitted a promo adjustment ticket NS-1020 with a 2-business-day turnaround.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL021,AG009,2026-02-13,41,"Agent: Hi there, Skyler at Northstar Support. How can I help?
+Customer: Hi, this is Sofia. Just checking if ticket REF-5021 was closed.
+Agent: Let me verify your registered email prefix on the account.
+Customer: Confirmed, it matches.
+Agent: Yes, REF-5021 was completed this morning and confirmation was sent.
+Customer: Great, thanks!
+Agent: Thanks for calling Northstar Support. Have a great day.",Yes
+CALL022,AG010,2026-02-15,214,"Agent: Hi there, Devon here from Northstar Support. How can I help?
+Customer: Hi, my name is Liam. My home fiber connection keeps dropping every twenty minutes since yesterday evening.
+Customer: My reference number is REF-5022 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I ran remote line diagnostics and found an active neighborhood node outage affecting your area.
+Agent: Network engineering is working on the node repair under NS-1022, and an SMS outage alert has been enabled for your account.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL023,AG011,2026-02-17,186,"Agent: Thank you for calling Northstar Customer Support. My name is Rowan. How may I assist you today?
+Customer: Hi, my name is Chloe. My order shows delivered on the portal, but nothing arrived at my doorstep.
+Customer: My reference number is REF-5023 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5023.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I checked the courier scan GPS log, saw it was dropped at the wrong building, and dispatched a priority replacement shipment.
+Agent: Your replacement order is booked with express delivery under tracking reference NS-1023.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL024,AG012,2026-02-19,626,"Agent: Please share what you are calling about so I can pull up the queue.
+Hi, my name is Alex. I am locked out of my online portal after resetting my password twice.
+Customer: My reference number is REF-5024 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5024.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: Your account lock was triggered by a multi-factor token sync error that requires identity desk approval.
+Agent: I escalated your unlock request to our security operations team under ticket NS-1024 for review within 4 hours.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL025,AG001,2026-02-21,293,"Agent: Thank you for calling Northstar Customer Support. My name is Avery. How may I assist you today?
+Customer: Hi, my name is Sofia. My annual plan auto-renewed this morning even though I meant to switch to monthly billing.
+Customer: My reference number is REF-5025 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5025.
+Agent: Thank you, the security verification check is complete.
+Agent: I cancelled the annual renewal cycle, switched your plan to monthly billing, and issued a prorated credit.
+Agent: Your updated monthly schedule and credit receipt are recorded under NS-1025.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL026,AG002,2026-02-23,116,"Agent: Good afternoon, you are speaking with Jordan at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Liam. The smart thermostat I ordered arrived with a cracked display screen.
+Customer: My reference number is REF-5026 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5026.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I approved an instant warranty swap, emailed a prepaid return label, and queued a brand-new unit for dispatch.
+Agent: Your replacement shipment and return label details are saved under NS-1026.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL027,AG003,2026-02-25,478,"Agent: Hi there, Morgan here from Northstar Support. How can I help?
+Customer: Hi, my name is Chloe. I need to move my Friday installation window because I have a conflict at work.
+Customer: My reference number is REF-5027 if that helps.
+[Crosstalk] Customer: Sorry, go ahead—I didn't mean to talk over you. Agent: No worries at all, please continue.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I checked the regional dispatch calendar and moved your installation to Monday afternoon between 1 PM and 3 PM.
+Agent: Your updated appointment slot is locked in under booking reference NS-1027.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL028,AG004,2026-02-27,19,"Agent: Good afternoon, Cameron speaking.
+Customer: Oh sorry, I dialed the wrong extension—I needed hardware sales.
+Agent: No problem at all. I can transfer you over or you can call our sales desk directly.
+Customer: I will redial sales, thanks.",No
+CALL029,AG005,2026-03-01,252,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Sofia. I returned my router two weeks ago and still have not seen the deposit refund.
+Customer: My reference number is REF-5029 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5029.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I matched the warehouse scan receipt to your account and released the held deposit refund manually.
+Agent: The deposit refund is processed under NS-1029 and will appear within 3 working days.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL030,AG006,2026-03-03,552,"Agent: Thank you for calling Northstar Customer Support. My name is Taylor. How may I assist you today?
+Customer: Hi, my name is Liam. I signed up using a referral code last month, but the welcome credit never appeared on my bill.
+Customer: My reference number is REF-5030 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5030.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I verified the referral eligibility on your signup date and applied the promotional credit directly to your next invoice.
+Agent: Your adjusted invoice balance is confirmed under reference NS-1030.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL031,AG007,2026-03-05,123,"Agent: Good afternoon, you are speaking with Casey at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Chloe. I noticed two identical charges on my monthly statement from Tuesday and I need one reversed.
+Customer: My reference number is REF-5031 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5031.
+Agent: Thank you, the security verification check is complete.
+Agent: I reviewed your billing ledger, confirmed the duplicate authorization, and processed a full reversal for the extra charge.
+Agent: The refund confirmation has been emailed to your registered address and will settle within 3 to 5 business days.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL032,AG008,2026-03-07,237,"Agent: Hi there, Quinn here from Northstar Support. How can I help?
+Hi, my name is Alex. My home fiber connection keeps dropping every twenty minutes since yesterday evening.
+Customer: My reference number is REF-5032 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I ran remote line diagnostics and found an active neighborhood node outage affecting your area.
+Agent: Network engineering is working on the node repair under NS-1032, and an SMS outage alert has been enabled for your account.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL033,AG009,2026-03-09,766,"Agent: Thank you for calling Northstar Customer Support. My name is Skyler. How may I assist you today?
+Customer: Hi, my name is Sofia. My order shows delivered on the portal, but nothing arrived at my doorstep.
+Customer: My reference number is REF-5033 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5033.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I reviewed the courier proof-of-delivery photo and opened a carrier trace investigation.
+Agent: The carrier investigation NS-1033 takes up to 48 hours before we can authorize a replacement or refund.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",No
+CALL034,AG010,2026-03-11,323,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Liam. I am locked out of my online portal after resetting my password twice.
+Customer: My reference number is REF-5034 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5034.
+Agent: Thank you, the security verification check is complete.
+Agent: I cleared the temporary security lock, verified your recovery channel, and sent a fresh one-time reset link.
+Agent: You confirmed you can now sign in to the portal; case NS-1034 is closed.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL035,AG011,2026-03-13,29,"Agent: Welcome to Northstar Support, my name is Rowan.
+Hello? Can you hear me? My signal is breaking up.
+[Crosstalk] Agent: I can barely hear you—could you repeat your reference number?
+Customer: It is REF— [audio disconnected]",No
+CALL036,AG012,2026-03-15,597,"Agent: Good afternoon, you are speaking with Parker at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Alex. The smart thermostat I ordered arrived with a cracked display screen.
+Customer: My reference number is REF-5036 if that helps.
+[Crosstalk] Customer: Sorry, go ahead—I didn't mean to talk over you. Agent: No worries at all, please continue.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5036.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: Our warehouse team needs photos of the outer shipping box before releasing a damage replacement.
+Agent: I sent an upload link tied to NS-1036 so we can ship your replacement as soon as the photos arrive.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL037,AG001,2026-03-17,272,"Agent: Hi there, Avery here from Northstar Support. How can I help?
+Customer: Hi, my name is Sofia. I need to move my Friday installation window because I have a conflict at work.
+Customer: My reference number is REF-5037 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I checked the regional dispatch calendar and moved your installation to Monday afternoon between 1 PM and 3 PM.
+Agent: Your updated appointment slot is locked in under booking reference NS-1037.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL038,AG002,2026-01-03,191,"Agent: Thank you for calling Northstar Customer Support. My name is Jordan. How may I assist you today?
+Customer: Hi, my name is Liam. I want to upgrade my data tier before traveling next week without losing my current discount.
+Customer: My reference number is REF-5038 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5038.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I applied the upgrade to the Plus tier while preserving your loyalty discount on the account.
+Agent: The new data allowance is active immediately under order NS-1038.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL039,AG003,2026-01-05,608,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Chloe. I returned my router two weeks ago and still have not seen the deposit refund.
+Customer: My reference number is REF-5039 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5039.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I matched the warehouse scan receipt to your account and released the held deposit refund manually.
+Agent: The deposit refund is processed under NS-1039 and will appear within 3 working days.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL040,AG004,2026-01-07,229,"Agent: Thank you for calling Northstar Customer Support. My name is Cameron. How may I assist you today?
+Hi, my name is Alex. I signed up using a referral code last month, but the welcome credit never appeared on my bill.
+Customer: My reference number is REF-5040 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5040.
+Agent: Thank you, the security verification check is complete.
+Agent: The referral link was entered after checkout, which requires manual marketing team validation.
+Agent: I submitted a promo adjustment ticket NS-1040 with a 2-business-day turnaround.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL041,AG005,2026-01-09,316,"Agent: Good afternoon, you are speaking with Riley at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Sofia. I noticed two identical charges on my monthly statement from Tuesday and I need one reversed.
+Customer: My reference number is REF-5041 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5041.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I reviewed your billing ledger, confirmed the duplicate authorization, and processed a full reversal for the extra charge.
+Agent: The refund confirmation has been emailed to your registered address and will settle within 3 to 5 business days.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL042,AG006,2026-01-11,30,"Agent: Hi there, Taylor at Northstar Support. How can I help?
+Customer: Hi, this is Liam. Just checking if ticket REF-5042 was closed.
+Agent: Let me verify your registered email prefix on the account.
+Customer: Confirmed, it matches.
+Agent: Yes, REF-5042 was completed this morning and confirmation was sent.
+Customer: Great, thanks!
+Agent: Thanks for calling Northstar Support. Have a great day.",Yes
+CALL043,AG007,2026-01-13,310,"Agent: Thank you for calling Northstar Customer Support. My name is Casey. How may I assist you today?
+Customer: Hi, my name is Chloe. My order shows delivered on the portal, but nothing arrived at my doorstep.
+Customer: My reference number is REF-5043 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5043.
+Agent: Thank you, the security verification check is complete.
+Agent: I checked the courier scan GPS log, saw it was dropped at the wrong building, and dispatched a priority replacement shipment.
+Agent: Your replacement order is booked with express delivery under tracking reference NS-1043.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL044,AG008,2026-01-15,309,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Alex. I am locked out of my online portal after resetting my password twice.
+Customer: My reference number is REF-5044 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5044.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: Your account lock was triggered by a multi-factor token sync error that requires identity desk approval.
+Agent: I escalated your unlock request to our security operations team under ticket NS-1044 for review within 4 hours.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL045,AG009,2026-01-17,435,"Agent: Thank you for calling Northstar Customer Support. My name is Skyler. How may I assist you today?
+Customer: Hi, my name is Sofia. My annual plan auto-renewed this morning even though I meant to switch to monthly billing.
+Customer: My reference number is REF-5045 if that helps.
+[Crosstalk] Customer: Sorry, go ahead—I didn't mean to talk over you. Agent: No worries at all, please continue.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5045.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I cancelled the annual renewal cycle, switched your plan to monthly billing, and issued a prorated credit.
+Agent: Your updated monthly schedule and credit receipt are recorded under NS-1045.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL046,AG010,2026-01-19,227,"Agent: Good afternoon, you are speaking with Devon at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Liam. The smart thermostat I ordered arrived with a cracked display screen.
+Customer: My reference number is REF-5046 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5046.
+Agent: Thank you, the security verification check is complete.
+Agent: I approved an instant warranty swap, emailed a prepaid return label, and queued a brand-new unit for dispatch.
+Agent: Your replacement shipment and return label details are saved under NS-1046.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL047,AG011,2026-01-21,329,"Agent: Hi there, Rowan here from Northstar Support. How can I help?
+Customer: Hi, my name is Chloe. I need to move my Friday installation window because I have a conflict at work.
+Customer: My reference number is REF-5047 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I checked the regional dispatch calendar and moved your installation to Monday afternoon between 1 PM and 3 PM.
+Agent: Your updated appointment slot is locked in under booking reference NS-1047.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL048,AG012,2026-01-23,506,"Agent: Thank you for calling Northstar Customer Support. My name is Parker. How may I assist you today?
+Hi, my name is Alex. I want to upgrade my data tier before traveling next week without losing my current discount.
+Customer: My reference number is REF-5048 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5048.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: The legacy promotional code on your account is incompatible with the new Plus tier under current rules.
+Agent: I saved a comparison quote under NS-1048 and escalated an exception request to the retention desk.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL049,AG001,2026-01-25,48,"Agent: Good afternoon, Avery speaking.
+Customer: Oh sorry, I dialed the wrong extension—I needed hardware sales.
+Agent: No problem at all. I can transfer you over or you can call our sales desk directly.
+Customer: I will redial sales, thanks.",No
+CALL050,AG002,2026-01-27,118,"Agent: Thank you for calling Northstar Customer Support. My name is Jordan. How may I assist you today?
+Customer: Hi, my name is Liam. I signed up using a referral code last month, but the welcome credit never appeared on my bill.
+Customer: My reference number is REF-5050 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5050.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I verified the referral eligibility on your signup date and applied the promotional credit directly to your next invoice.
+Agent: Your adjusted invoice balance is confirmed under reference NS-1050.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL051,AG003,2026-01-29,451,"Agent: Good afternoon, you are speaking with Morgan at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Chloe. I noticed two identical charges on my monthly statement from Tuesday and I need one reversed.
+Customer: My reference number is REF-5051 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5051.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I reviewed your billing ledger, confirmed the duplicate authorization, and processed a full reversal for the extra charge.
+Agent: The refund confirmation has been emailed to your registered address and will settle within 3 to 5 business days.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL052,AG004,2026-01-31,142,"Agent: Hi there, Cameron here from Northstar Support. How can I help?
+Customer: Hi, my name is Alex. My home fiber connection keeps dropping every twenty minutes since yesterday evening.
+Customer: My reference number is REF-5052 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I ran remote line diagnostics and found an active neighborhood node outage affecting your area.
+Agent: Network engineering is working on the node repair under NS-1052, and an SMS outage alert has been enabled for your account.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL053,AG005,2026-02-02,325,"Agent: Thank you for calling Northstar Customer Support. My name is Riley. How may I assist you today?
+Customer: Hi, my name is Sofia. My order shows delivered on the portal, but nothing arrived at my doorstep.
+Customer: My reference number is REF-5053 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5053.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I checked the courier scan GPS log, saw it was dropped at the wrong building, and dispatched a priority replacement shipment.
+Agent: Your replacement order is booked with express delivery under tracking reference NS-1053.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL054,AG006,2026-02-04,823,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Liam. I am locked out of my online portal after resetting my password twice.
+Customer: My reference number is REF-5054 if that helps.
+[Crosstalk] Customer: Sorry, go ahead—I didn't mean to talk over you. Agent: No worries at all, please continue.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5054.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I cleared the temporary security lock, verified your recovery channel, and sent a fresh one-time reset link.
+Agent: You confirmed you can now sign in to the portal; case NS-1054 is closed.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL055,AG007,2026-02-06,326,"Agent: Thank you for calling Northstar Customer Support. My name is Casey. How may I assist you today?
+Customer: Hi, my name is Chloe. My annual plan auto-renewed this morning even though I meant to switch to monthly billing.
+Customer: My reference number is REF-5055 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5055.
+Agent: Thank you, the security verification check is complete.
+Agent: The renewal invoice was billed through a third-party app store, so our billing console cannot modify it directly.
+Agent: I documented your cancellation request under NS-1055 and provided the app-store refund claim steps.
+Customer: Okay, I understand the next step. Please keep me updated.",No
+CALL056,AG008,2026-02-08,24,"Agent: Welcome to Northstar Support, my name is Quinn.
+Hello? Can you hear me? My signal is breaking up.
+[Crosstalk] Agent: I can barely hear you—could you repeat your reference number?
+Customer: It is REF— [audio disconnected]",No
+CALL057,AG009,2026-02-10,509,"Agent: Hi there, Skyler here from Northstar Support. How can I help?
+Customer: Hi, my name is Sofia. I need to move my Friday installation window because I have a conflict at work.
+Customer: My reference number is REF-5057 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I checked the regional dispatch calendar and moved your installation to Monday afternoon between 1 PM and 3 PM.
+Agent: Your updated appointment slot is locked in under booking reference NS-1057.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL058,AG010,2026-02-12,255,"Agent: Thank you for calling Northstar Customer Support. My name is Devon. How may I assist you today?
+Customer: Hi, my name is Liam. I want to upgrade my data tier before traveling next week without losing my current discount.
+Customer: My reference number is REF-5058 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5058.
+Agent: Thank you, the security verification check is complete.
+Agent: I applied the upgrade to the Plus tier while preserving your loyalty discount on the account.
+Agent: The new data allowance is active immediately under order NS-1058.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL059,AG011,2026-02-14,233,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Chloe. I returned my router two weeks ago and still have not seen the deposit refund.
+Customer: My reference number is REF-5059 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5059.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I matched the warehouse scan receipt to your account and released the held deposit refund manually.
+Agent: The deposit refund is processed under NS-1059 and will appear within 3 working days.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL060,AG012,2026-02-16,428,"Agent: Thank you for calling Northstar Customer Support. My name is Parker. How may I assist you today?
+Customer: Hi, my name is Alex. I signed up using a referral code last month, but the welcome credit never appeared on my bill.
+Customer: My reference number is REF-5060 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5060.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: The referral link was entered after checkout, which requires manual marketing team validation.
+Agent: I submitted a promo adjustment ticket NS-1060 with a 2-business-day turnaround.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL061,AG001,2026-02-18,289,"Agent: Good afternoon, you are speaking with Avery at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Sofia. I noticed two identical charges on my monthly statement from Tuesday and I need one reversed.
+Customer: My reference number is REF-5061 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5061.
+Agent: Thank you, the security verification check is complete.
+Agent: I reviewed your billing ledger, confirmed the duplicate authorization, and processed a full reversal for the extra charge.
+Agent: The refund confirmation has been emailed to your registered address and will settle within 3 to 5 business days.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL062,AG002,2026-02-20,226,"Agent: Hi there, Jordan here from Northstar Support. How can I help?
+Customer: Hi, my name is Liam. My home fiber connection keeps dropping every twenty minutes since yesterday evening.
+Customer: My reference number is REF-5062 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I ran remote diagnostics on your router line, detected signal packet loss, and pushed a firmware reset plus booked a line technician.
+Agent: Your technician visit is confirmed for tomorrow morning under reference NS-1062.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL063,AG003,2026-02-22,44,"Agent: Hi there, Morgan at Northstar Support. How can I help?
+Customer: Hi, this is Chloe. Just checking if ticket REF-5063 was closed.
+Agent: Let me verify your registered email prefix on the account.
+Customer: Confirmed, it matches.
+Agent: Yes, REF-5063 was completed this morning and confirmation was sent.
+Customer: Great, thanks!
+Agent: Thanks for calling Northstar Support. Have a great day.",Yes
+CALL064,AG004,2026-02-24,166,"Agent: Please share what you are calling about so I can pull up the queue.
+Hi, my name is Alex. I am locked out of my online portal after resetting my password twice.
+Customer: My reference number is REF-5064 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5064.
+Agent: Thank you, the security verification check is complete.
+Agent: Your account lock was triggered by a multi-factor token sync error that requires identity desk approval.
+Agent: I escalated your unlock request to our security operations team under ticket NS-1064 for review within 4 hours.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL065,AG005,2026-02-26,209,"Agent: Thank you for calling Northstar Customer Support. My name is Riley. How may I assist you today?
+Customer: Hi, my name is Sofia. My annual plan auto-renewed this morning even though I meant to switch to monthly billing.
+Customer: My reference number is REF-5065 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5065.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I cancelled the annual renewal cycle, switched your plan to monthly billing, and issued a prorated credit.
+Agent: Your updated monthly schedule and credit receipt are recorded under NS-1065.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL066,AG006,2026-02-28,477,"Agent: Good afternoon, you are speaking with Taylor at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Liam. The smart thermostat I ordered arrived with a cracked display screen.
+Customer: My reference number is REF-5066 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5066.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: Our warehouse team needs photos of the outer shipping box before releasing a damage replacement.
+Agent: I sent an upload link tied to NS-1066 so we can ship your replacement as soon as the photos arrive.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL067,AG007,2026-03-02,239,"Agent: Hi there, Casey here from Northstar Support. How can I help?
+Customer: Hi, my name is Chloe. I need to move my Friday installation window because I have a conflict at work.
+Customer: My reference number is REF-5067 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I checked the regional dispatch calendar and moved your installation to Monday afternoon between 1 PM and 3 PM.
+Agent: Your updated appointment slot is locked in under booking reference NS-1067.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL068,AG008,2026-03-04,255,"Agent: Thank you for calling Northstar Customer Support. My name is Quinn. How may I assist you today?
+Customer: Hi, my name is Alex. I want to upgrade my data tier before traveling next week without losing my current discount.
+Customer: My reference number is REF-5068 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5068.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: The legacy promotional code on your account is incompatible with the new Plus tier under current rules.
+Agent: I saved a comparison quote under NS-1068 and escalated an exception request to the retention desk.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL069,AG009,2026-03-06,818,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Sofia. I returned my router two weeks ago and still have not seen the deposit refund.
+Customer: My reference number is REF-5069 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5069.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I matched the warehouse scan receipt to your account and released the held deposit refund manually.
+Agent: The deposit refund is processed under NS-1069 and will appear within 3 working days.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL070,AG010,2026-03-08,29,"Agent: Good afternoon, Devon speaking.
+Customer: Oh sorry, I dialed the wrong extension—I needed hardware sales.
+Agent: No problem at all. I can transfer you over or you can call our sales desk directly.
+Customer: I will redial sales, thanks.",No
+CALL071,AG011,2026-03-10,265,"Agent: Good afternoon, you are speaking with Rowan at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Chloe. I noticed two identical charges on my monthly statement from Tuesday and I need one reversed.
+Customer: My reference number is REF-5071 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5071.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I reviewed your billing ledger, confirmed the duplicate authorization, and processed a full reversal for the extra charge.
+Agent: The refund confirmation has been emailed to your registered address and will settle within 3 to 5 business days.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL072,AG012,2026-03-12,603,"Agent: Hi there, Parker here from Northstar Support. How can I help?
+Hi, my name is Alex. My home fiber connection keeps dropping every twenty minutes since yesterday evening.
+Customer: My reference number is REF-5072 if that helps.
+[Crosstalk] Customer: Sorry, go ahead—I didn't mean to talk over you. Agent: No worries at all, please continue.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I ran remote line diagnostics and found an active neighborhood node outage affecting your area.
+Agent: Network engineering is working on the node repair under NS-1072, and an SMS outage alert has been enabled for your account.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL073,AG001,2026-03-14,230,"Agent: Thank you for calling Northstar Customer Support. My name is Avery. How may I assist you today?
+Customer: Hi, my name is Sofia. My order shows delivered on the portal, but nothing arrived at my doorstep.
+Customer: My reference number is REF-5073 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5073.
+Agent: Thank you, the security verification check is complete.
+Agent: I checked the courier scan GPS log, saw it was dropped at the wrong building, and dispatched a priority replacement shipment.
+Agent: Your replacement order is booked with express delivery under tracking reference NS-1073.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL074,AG002,2026-03-16,241,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Liam. I am locked out of my online portal after resetting my password twice.
+Customer: My reference number is REF-5074 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5074.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I cleared the temporary security lock, verified your recovery channel, and sent a fresh one-time reset link.
+Agent: You confirmed you can now sign in to the portal; case NS-1074 is closed.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL075,AG003,2026-01-02,480,"Agent: Thank you for calling Northstar Customer Support. My name is Morgan. How may I assist you today?
+Customer: Hi, my name is Chloe. My annual plan auto-renewed this morning even though I meant to switch to monthly billing.
+Customer: My reference number is REF-5075 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5075.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I cancelled the annual renewal cycle, switched your plan to monthly billing, and issued a prorated credit.
+Agent: Your updated monthly schedule and credit receipt are recorded under NS-1075.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL076,AG004,2026-01-04,247,"Agent: Good afternoon, you are speaking with Cameron at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Alex. The smart thermostat I ordered arrived with a cracked display screen.
+Customer: My reference number is REF-5076 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5076.
+Agent: Thank you, the security verification check is complete.
+Agent: Our warehouse team needs photos of the outer shipping box before releasing a damage replacement.
+Agent: I sent an upload link tied to NS-1076 so we can ship your replacement as soon as the photos arrive.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL077,AG005,2026-01-06,46,"Agent: Welcome to Northstar Support, my name is Riley.
+Hello? Can you hear me? My signal is breaking up.
+[Crosstalk] Agent: I can barely hear you—could you repeat your reference number?
+Customer: It is REF— [audio disconnected]",No
+CALL078,AG006,2026-01-08,753,"Agent: Thank you for calling Northstar Customer Support. My name is Taylor. How may I assist you today?
+Customer: Hi, my name is Liam. I want to upgrade my data tier before traveling next week without losing my current discount.
+Customer: My reference number is REF-5078 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5078.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I applied the upgrade to the Plus tier while preserving your loyalty discount on the account.
+Agent: The new data allowance is active immediately under order NS-1078.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL079,AG007,2026-01-10,117,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Chloe. I returned my router two weeks ago and still have not seen the deposit refund.
+Customer: My reference number is REF-5079 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5079.
+Agent: Thank you, the security verification check is complete.
+Agent: I matched the warehouse scan receipt to your account and released the held deposit refund manually.
+Agent: The deposit refund is processed under NS-1079 and will appear within 3 working days.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL080,AG008,2026-01-12,226,"Agent: Thank you for calling Northstar Customer Support. My name is Quinn. How may I assist you today?
+Hi, my name is Alex. I signed up using a referral code last month, but the welcome credit never appeared on my bill.
+Customer: My reference number is REF-5080 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5080.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: The referral link was entered after checkout, which requires manual marketing team validation.
+Agent: I submitted a promo adjustment ticket NS-1080 with a 2-business-day turnaround.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL081,AG009,2026-01-14,696,"Agent: Good afternoon, you are speaking with Skyler at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Sofia. I noticed two identical charges on my monthly statement from Tuesday and I need one reversed.
+Customer: My reference number is REF-5081 if that helps.
+[Crosstalk] Customer: Sorry, go ahead—I didn't mean to talk over you. Agent: No worries at all, please continue.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5081.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I reviewed your billing ledger, confirmed the duplicate authorization, and processed a full reversal for the extra charge.
+Agent: The refund confirmation has been emailed to your registered address and will settle within 3 to 5 business days.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL082,AG010,2026-01-16,316,"Agent: Hi there, Devon here from Northstar Support. How can I help?
+Customer: Hi, my name is Liam. My home fiber connection keeps dropping every twenty minutes since yesterday evening.
+Customer: My reference number is REF-5082 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I ran remote diagnostics on your router line, detected signal packet loss, and pushed a firmware reset plus booked a line technician.
+Agent: Your technician visit is confirmed for tomorrow morning under reference NS-1082.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL083,AG011,2026-01-18,125,"Agent: Thank you for calling Northstar Customer Support. My name is Rowan. How may I assist you today?
+Customer: Hi, my name is Chloe. My order shows delivered on the portal, but nothing arrived at my doorstep.
+Customer: My reference number is REF-5083 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5083.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I checked the courier scan GPS log, saw it was dropped at the wrong building, and dispatched a priority replacement shipment.
+Agent: Your replacement order is booked with express delivery under tracking reference NS-1083.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL084,AG012,2026-01-20,48,"Agent: Hi there, Parker at Northstar Support. How can I help?
+Customer: Hi, this is Alex. Just checking if ticket REF-5084 was closed.
+Agent: Let me verify your registered email prefix on the account.
+Customer: Confirmed, it matches.
+Agent: Yes, REF-5084 was completed this morning and confirmation was sent.
+Customer: Great, thanks!
+Agent: Thanks for calling Northstar Support. Have a great day.",Yes
+CALL085,AG001,2026-01-22,246,"Agent: Thank you for calling Northstar Customer Support. My name is Avery. How may I assist you today?
+Customer: Hi, my name is Sofia. My annual plan auto-renewed this morning even though I meant to switch to monthly billing.
+Customer: My reference number is REF-5085 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5085.
+Agent: Thank you, the security verification check is complete.
+Agent: I cancelled the annual renewal cycle, switched your plan to monthly billing, and issued a prorated credit.
+Agent: Your updated monthly schedule and credit receipt are recorded under NS-1085.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL086,AG002,2026-01-24,279,"Agent: Good afternoon, you are speaking with Jordan at Northstar Care. What can I help you sort out today?
+Customer: Hi, my name is Liam. The smart thermostat I ordered arrived with a cracked display screen.
+Customer: My reference number is REF-5086 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5086.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I approved an instant warranty swap, emailed a prepaid return label, and queued a brand-new unit for dispatch.
+Agent: Your replacement shipment and return label details are saved under NS-1086.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL087,AG003,2026-01-26,696,"Agent: Hi there, Morgan here from Northstar Support. How can I help?
+Customer: Hi, my name is Chloe. I need to move my Friday installation window because I have a conflict at work.
+Customer: My reference number is REF-5087 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I checked the regional dispatch calendar and moved your installation to Monday afternoon between 1 PM and 3 PM.
+Agent: Your updated appointment slot is locked in under booking reference NS-1087.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL088,AG004,2026-01-28,140,"Agent: Thank you for calling Northstar Customer Support. My name is Cameron. How may I assist you today?
+Hi, my name is Alex. I want to upgrade my data tier before traveling next week without losing my current discount.
+Customer: My reference number is REF-5088 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5088.
+Agent: Thank you, the security verification check is complete.
+Agent: The legacy promotional code on your account is incompatible with the new Plus tier under current rules.
+Agent: I saved a comparison quote under NS-1088 and escalated an exception request to the retention desk.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL089,AG005,2026-01-30,249,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Sofia. I returned my router two weeks ago and still have not seen the deposit refund.
+Customer: My reference number is REF-5089 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5089.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I matched the warehouse scan receipt to your account and released the held deposit refund manually.
+Agent: The deposit refund is processed under NS-1089 and will appear within 3 working days.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL090,AG006,2026-02-01,834,"Agent: Thank you for calling Northstar Customer Support. My name is Taylor. How may I assist you today?
+Customer: Hi, my name is Liam. I signed up using a referral code last month, but the welcome credit never appeared on my bill.
+Customer: My reference number is REF-5090 if that helps.
+[Crosstalk] Customer: Sorry, go ahead—I didn't mean to talk over you. Agent: No worries at all, please continue.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5090.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I verified the referral eligibility on your signup date and applied the promotional credit directly to your next invoice.
+Agent: Your adjusted invoice balance is confirmed under reference NS-1090.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL091,AG007,2026-02-03,37,"Agent: Good afternoon, Casey speaking.
+Customer: Oh sorry, I dialed the wrong extension—I needed hardware sales.
+Agent: No problem at all. I can transfer you over or you can call our sales desk directly.
+Customer: I will redial sales, thanks.",No
+CALL092,AG008,2026-02-05,251,"Agent: Hi there, Quinn here from Northstar Support. How can I help?
+Customer: Hi, my name is Alex. My home fiber connection keeps dropping every twenty minutes since yesterday evening.
+Customer: My reference number is REF-5092 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I ran remote line diagnostics and found an active neighborhood node outage affecting your area.
+Agent: Network engineering is working on the node repair under NS-1092, and an SMS outage alert has been enabled for your account.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL093,AG009,2026-02-07,655,"Agent: Thank you for calling Northstar Customer Support. My name is Skyler. How may I assist you today?
+Customer: Hi, my name is Sofia. My order shows delivered on the portal, but nothing arrived at my doorstep.
+Customer: My reference number is REF-5093 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5093.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: I checked the courier scan GPS log, saw it was dropped at the wrong building, and dispatched a priority replacement shipment.
+Agent: Your replacement order is booked with express delivery under tracking reference NS-1093.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL094,AG010,2026-02-09,329,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Liam. I am locked out of my online portal after resetting my password twice.
+Customer: My reference number is REF-5094 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5094.
+Agent: Thank you, the security verification check is complete.
+Agent: I cleared the temporary security lock, verified your recovery channel, and sent a fresh one-time reset link.
+Agent: You confirmed you can now sign in to the portal; case NS-1094 is closed.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",Yes
+CALL095,AG011,2026-02-11,290,"Agent: Thank you for calling Northstar Customer Support. My name is Rowan. How may I assist you today?
+Customer: Hi, my name is Chloe. My annual plan auto-renewed this morning even though I meant to switch to monthly billing.
+Customer: My reference number is REF-5095 if that helps.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5095.
+Agent: Thank you, the security verification check is complete.
+Agent: I am sorry for the inconvenience this has caused you today; I will take ownership of checking this for you.
+Agent: I cancelled the annual renewal cycle, switched your plan to monthly billing, and issued a prorated credit.
+Agent: Your updated monthly schedule and credit receipt are recorded under NS-1095.
+Customer: That makes total sense. Thank you for sorting that out.",Yes
+CALL096,AG012,2026-02-13,434,"Agent: Good afternoon, you are speaking with Parker at Northstar Care. What can I help you sort out today?
+Hi, my name is Alex. The smart thermostat I ordered arrived with a cracked display screen.
+Customer: My reference number is REF-5096 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5096.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: Our warehouse team needs photos of the outer shipping box before releasing a damage replacement.
+Agent: I sent an upload link tied to NS-1096 so we can ship your replacement as soon as the photos arrive.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
+CALL097,AG001,2026-02-15,198,"Agent: Hi there, Avery here from Northstar Support. How can I help?
+Customer: Hi, my name is Sofia. I need to move my Friday installation window because I have a conflict at work.
+Customer: My reference number is REF-5097 if that helps.
+Agent: I will check the general case queue first without opening private account verification.
+Agent: I checked the regional dispatch calendar and moved your installation to Monday afternoon between 1 PM and 3 PM.
+Agent: Your updated appointment slot is locked in under booking reference NS-1097.
+Customer: That makes total sense. Thank you for sorting that out.
+Agent: Is there anything else I can assist you with today? If not, thanks for calling and take care.",Yes
+CALL098,AG002,2026-02-17,44,"Agent: Welcome to Northstar Support, my name is Jordan.
+Hello? Can you hear me? My signal is breaking up.
+[Crosstalk] Agent: I can barely hear you—could you repeat your reference number?
+Customer: It is REF— [audio disconnected]",No
+CALL099,AG003,2026-02-19,690,"Agent: Please share what you are calling about so I can pull up the queue.
+Customer: Hi, my name is Chloe. I returned my router two weeks ago and still have not seen the deposit refund.
+Customer: My reference number is REF-5099 if that helps.
+[Crosstalk] Customer: Sorry, go ahead—I didn't mean to talk over you. Agent: No worries at all, please continue.
+Agent: For security verification, could you confirm the security PIN on your profile?
+Customer: Yes, I confirmed both and the reference is REF-5099.
+Agent: Thank you, the security verification check is complete.
+Agent: I completely understand how frustrating that delay must feel, and I appreciate you bringing it to us.
+Customer: I also checked the website FAQ earlier, and it gave conflicting steps.
+Agent: Thank you for letting me know; I am reviewing the full activity log so you do not have to repeat anything.
+Agent: The return parcel is still in transit at the regional sorting hub without a final warehouse scan.
+Agent: I linked the return tracking to NS-1099 so the refund triggers automatically on warehouse check-in.
+Customer: Okay, I understand the next step. Please keep me updated.",No
+CALL100,AG004,2026-02-21,137,"Agent: Thank you for calling Northstar Customer Support. My name is Cameron. How may I assist you today?
+Customer: Hi, my name is Alex. I signed up using a referral code last month, but the welcome credit never appeared on my bill.
+Customer: My reference number is REF-5100 if that helps.
+Agent: Before I access your account details, could you confirm your registered email address and postcode?
+Customer: Yes, I confirmed both and the reference is REF-5100.
+Agent: Thank you, the security verification check is complete.
+Agent: The referral link was entered after checkout, which requires manual marketing team validation.
+Agent: I submitted a promo adjustment ticket NS-1100 with a 2-business-day turnaround.
+Customer: Okay, I understand the next step. Please keep me updated.
+Agent: Thank you for contacting Northstar Support today. Have a wonderful rest of your day.",No
